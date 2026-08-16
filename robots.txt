@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://shahnaim.vercel.app/sitemap.xml
