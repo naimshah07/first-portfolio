@@ -5,7 +5,7 @@
 A clean, minimal, and fully responsive personal portfolio website built using only HTML, CSS, and JavaScript — no frameworks required.
 
 <h2>
-  <a href="https://shahnaim.vercel.app/">naimshah.in</a>
+  <a href="https://shahnaim.vercel.app/">Portfolio</a>
 </h2>
 
 </div>
